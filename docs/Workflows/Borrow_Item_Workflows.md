@@ -1,0 +1,5 @@
+- Borrow Item Workflows
+  - The item owner approves a pending request.
+     - Approving with `approve_borrowing_request(p_request_id)` changes the request to `approved`, marks the item `borrowed`, creates a borrowing-history entry.
+  - The item owner declines a pending request.
+    - Declining with `decline_borrowing_request(p_request_id)` changes only that pending request to `declined`.
