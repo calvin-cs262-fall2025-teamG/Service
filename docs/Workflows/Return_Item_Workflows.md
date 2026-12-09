@@ -1,0 +1,4 @@
+- Return Item Workflows
+  - The borrower returns the item to its owner.
+  - The owner confirms the return with `mark_item_returned(p_request_id)`. This records `returned_at` in borrowing history, changes the item status back to `available`, and clears its `return_date`.
+  - Only the item owner can confirm a return, and only while that request has an open borrowing-history entry.
