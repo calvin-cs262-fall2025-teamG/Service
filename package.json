@@ -8,12 +8,18 @@
     "node": "22.x"
   },
   "scripts": {
-    "test": "node --experimental-strip-types --test --test-concurrency=1 tests/auth.test.ts tests/database-functions.test.ts tests/member-roles.test.ts tests/rls.test.ts tests/storage.test.ts",
+    "test": "node --experimental-strip-types --test --test-concurrency=1 tests/auth.test.ts tests/database-functions.test.ts tests/member-roles.test.ts tests/rls.test.ts tests/storage.test.ts tests/workflows/admin-owner-workflows tests/workflows/borrow-item-workflows tests/workflows/join-community-workflows tests/workflows/leave-community-workflows tests/workflows/request-item-workflows tests/workflows/return-item-workflows",
     "test:database-functions": "node --experimental-strip-types --test tests/database-functions.test.ts",
     "test:rls": "node --experimental-strip-types --test tests/rls.test.ts",
     "test:auth": "node --experimental-strip-types --test tests/auth.test.ts",
     "test:storage": "node --experimental-strip-types --test tests/storage.test.ts",
     "test:member-roles": "node --experimental-strip-types --test tests/member-roles.test.ts",
+    "test:admin-owner-workflows": "node --experimental-strip-types --test --tests/workflows/admin-owner-workflows",
+    "test:borrow-item-workflows": "node --experimental-strip-types --test --tests/workflows/borrow-item-workflows",
+    "test:join-community-workflows": "node --experimental-strip-types --test --tests/workflows/join-community-workflows",
+    "test:leave-community-workflows": "node --experimental-strip-types --test --tests/workflows/leave-community-workflows",
+    "test:request-item-workflows": "node --experimental-strip-types --test --tests/workflows/request-item-workflows",
+    "test:return-item-workflows": "node --experimental-strip-types --test --tests/workflows/return-item-workflows",
     "type-check": "tsc --noEmit"
   },
   "devDependencies": {
